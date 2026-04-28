@@ -1,7 +1,7 @@
 # Namespace for vendor-specific earnings row parsers.
 module EarningsParsers
 	# Chooses the parser implementation based on employer name.
-	Class ParserFactory
+	class ParserFactory
 		def self.build(employer)
 			case employer.name
 			when "Acme"
